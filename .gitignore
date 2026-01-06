@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+.Python
+.DS_Store
+.idea/
+.vscode/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.cache/
+.cursor/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Project artifacts (models/outputs)
+waste-detection/weights/
+*.pt
+*.onnx
+*.pth
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+
